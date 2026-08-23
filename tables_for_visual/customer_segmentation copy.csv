@@ -1,0 +1,4 @@
+#,customer_segment,customers,avg_win_rate,total_revenue,avg_deal_value,avg_opportunities,engaged_opportunities
+1,Average value customer,48,58.25,6500168,2503.35,95.54,4498
+2,Low value customer,34,54.98,2688256,2213.71,66.03,2177
+3,High value customer,3,60.37,817110,2476,181.33,537
